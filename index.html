@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Laurent Maxhuni | Portfolio</title>
+	<link rel="stylesheet" href="./style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<canvas id="starfield"></canvas>
+
+	<nav class="glass-nav">
+		<div class="logo">Laurent<span>.</span></div>
+		<ul class="nav-links">
+			<li><a href="#about">About</a></li>
+			<li><a href="#projects">Projects</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+	</nav>
+
+	<header class="hero" id="home">
+		<div class="content-container">
+			<h1 class="fade-in-up">Building AI tools and <br><span class="gradient-text">modern web products.</span></h1>
+			<p class="tagline fade-in-up delay-1">High school student • aspiring full-stack developer from Vushtrri, Kosovo</p>
+			<div class="hero-btns fade-in-up delay-2">
+				<a href="#projects" class="btn-primary">Explore Projects</a>
+				<a href="https://github.com/LaurentMaxhuni" class="btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+			</div>
+		</div>
+	</header>
+
+	<section id="about" class="glass-card section-padding">
+		<h2 class="section-title">About Me</h2>
+		<p class="lead-text">
+			I build useful products with clean interfaces, practical AI tools, and polished web experiences.
+			My work spans frontend interfaces, backend APIs, Chrome extensions, and AI-powered experiments that turn ideas into real projects.
+		</p>
+
+		<div class="skills-grid">
+			<div class="skill-card glass-effect" data-tilt>
+				<span class="icon">🧩</span>
+				<h3>Frontend</h3>
+				<p>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind</p>
+			</div>
+			<div class="skill-card glass-effect" data-tilt>
+				<span class="icon">⚙️</span>
+				<h3>Backend & Data</h3>
+				<p>Node.js, Express.js, MySQL, Firebase, Python</p>
+			</div>
+			<div class="skill-card glass-effect" data-tilt>
+				<span class="icon">🛠️</span>
+				<h3>Workflow</h3>
+				<p>Git, GitHub, VS Code, Chrome extensions, Vercel, Netlify</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Projects Section -->
+	<section id="projects" class="glass-card section-padding">
+		<h2 class="section-title">Featured Projects</h2>
+
+		<div class="project-grid">
+			<article class="project-card glass-effect scroll-reveal">
+				<div class="card-image" style="background: linear-gradient(45deg, #1a2a6c, #b21f1f, #fdbb2d);"></div>
+				<h3>Promptify</h3>
+				<p>A Chrome extension that upgrades prompts with one click across ChatGPT, Claude, Gemini, and Grok.</p>
+				<div class="project-links">
+					<a href="https://promptifying.vercel.app/" class="btn-text" target="_blank" rel="noopener noreferrer">Visit Project &rarr;</a>
+				</div>
+			</article>
+
+			<article class="project-card glass-effect scroll-reveal delay-1">
+				<div class="card-image" style="background: linear-gradient(45deg, #232526, #414345);"></div>
+				<h3>Vuent.ai</h3>
+				<p>An AI product experience with multiple chatbot modes, including AI Code and AI Designer.</p>
+				<div class="project-links">
+					<a href="https://vuentai.netlify.app/" class="btn-text" target="_blank" rel="noopener noreferrer">Visit Project &rarr;</a>
+				</div>
+			</article>
+
+			<article class="project-card glass-effect scroll-reveal delay-2">
+				<div class="card-image" style="background: linear-gradient(45deg, #3f0e40, #1a6f94);"></div>
+				<h3>Developer Blog</h3>
+				<p>Writing case studies, technical notes, and SEO-driven content around projects and web development.</p>
+				<div class="project-links">
+					<a href="https://laurentmaxhuni.vercel.app/blog" class="btn-text" target="_blank" rel="noopener noreferrer">Read Blog &rarr;</a>
+				</div>
+			</article>
+		</div>
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="glass-card section-padding">
+		<h2 class="section-title">Get In Touch</h2>
+		<p class="lead-text">I’m interested in AI tools, modern product interfaces, and clean websites.</p>
+
+		<div class="contact-container">
+			<div class="contact-links">
+				<a href="https://github.com/LaurentMaxhuni" class="big-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+				<a href="https://www.linkedin.com/in/laurent-maxhuni-56a394304/" class="big-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+				<a href="https://laurentmaxhuni.vercel.app/blog" class="big-link" target="_blank" rel="noopener noreferrer">Blog</a>
+			</div>
+		</div>
+
+		<footer class="footer">
+			<p>&copy; <span id="year"></span> Laurent Maxhuni.</p>
+		</footer>
+	</section>
+
+
+	<script src="./script.js"></script>
+</body>
+
+</html>
