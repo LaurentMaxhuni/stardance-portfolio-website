@@ -12,105 +12,72 @@
 </head>
 
 <body>
-	<canvas id="starfield"></canvas>
 
-	<nav class="glass-nav">
-		<div class="logo">Laurent<span>.</span></div>
-		<ul class="nav-links">
-			<li><a href="#about">About</a></li>
-			<li><a href="#projects">Projects</a></li>
-			<li><a href="#contact">Contact</a></li>
-		</ul>
-	</nav>
-
-	<header class="hero" id="home">
-		<div class="content-container">
-			<h1 class="fade-in-up">Building AI tools and <br><span class="gradient-text">modern web products.</span></h1>
-			<p class="tagline fade-in-up delay-1">High school student • aspiring full-stack developer from Vushtrri, Kosovo</p>
-			<div class="hero-btns fade-in-up delay-2">
-				<a href="#projects" class="btn-primary">Explore Projects</a>
-				<a href="https://github.com/LaurentMaxhuni" class="btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
-			</div>
-		</div>
+	<header class="header">
+		<h1>my folio</h1>
+		<nav>
+			<ul>
+				<li><a href="#about">me</a></li>
+				<li><a href="#projects">stuff i made</a></li>
+			</ul>
+		</nav>
 	</header>
 
-	<section id="about" class="glass-card section-padding">
-		<h2 class="section-title">About Me</h2>
-		<p class="lead-text">
-			I build useful products with clean interfaces, practical AI tools, and polished web experiences.
-			My work spans frontend interfaces, backend APIs, Chrome extensions, and AI-powered experiments that turn ideas into real projects.
-		</p>
+	<section class="hero">
+		<div>
+			<h1>yello' there, the names Laurent</h1>
+			<p>i'm a software engineer and a web developer, and this is my portfolio.</p>
+			<button><a href="#projects">see my work</a></button>
+		</div>
+	</section>
 
-		<div class="skills-grid">
-			<div class="skill-card glass-effect" data-tilt>
-				<span class="icon">🧩</span>
-				<h3>Frontend</h3>
-				<p>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind</p>
+	<section class="about">
+		<h2>more info bout me</h2>
+		<div>
+			<div class="col-1">
+				<div class="item-1">
+					<h1>1.</h1>
+					<p>i like making stuff, and i like learning new stuff to make other stuff. 😎</p>
+				</div>
+				<div class="item-3">
+					<h1>3.</h1>
+					<p>i'm pretty dumb 🤪</p>
+				</div>
 			</div>
-			<div class="skill-card glass-effect" data-tilt>
-				<span class="icon">⚙️</span>
-				<h3>Backend & Data</h3>
-				<p>Node.js, Express.js, MySQL, Firebase, Python</p>
-			</div>
-			<div class="skill-card glass-effect" data-tilt>
-				<span class="icon">🛠️</span>
-				<h3>Workflow</h3>
-				<p>Git, GitHub, VS Code, Chrome extensions, Vercel, Netlify</p>
+			<div class="line"></div>
+			<div class="col-2">
+				<div class="item-2">
+					<h1>2.</h1>
+					<p>i'm a ai larper, and i love tokenmaxxing. 🤖</p>
+				</div>
 			</div>
 		</div>
 	</section>
 
-	<!-- Projects Section -->
-	<section id="projects" class="glass-card section-padding">
-		<h2 class="section-title">Featured Projects</h2>
-
-		<div class="project-grid">
-			<article class="project-card glass-effect scroll-reveal">
-				<div class="card-image" style="background: linear-gradient(45deg, #1a2a6c, #b21f1f, #fdbb2d);"></div>
-				<h3>Promptify</h3>
-				<p>A Chrome extension that upgrades prompts with one click across ChatGPT, Claude, Gemini, and Grok.</p>
-				<div class="project-links">
-					<a href="https://promptifying.vercel.app/" class="btn-text" target="_blank" rel="noopener noreferrer">Visit Project &rarr;</a>
-				</div>
-			</article>
-
-			<article class="project-card glass-effect scroll-reveal delay-1">
-				<div class="card-image" style="background: linear-gradient(45deg, #232526, #414345);"></div>
-				<h3>Vuent.ai</h3>
-				<p>An AI product experience with multiple chatbot modes, including AI Code and AI Designer.</p>
-				<div class="project-links">
-					<a href="https://vuentai.netlify.app/" class="btn-text" target="_blank" rel="noopener noreferrer">Visit Project &rarr;</a>
-				</div>
-			</article>
-
-			<article class="project-card glass-effect scroll-reveal delay-2">
-				<div class="card-image" style="background: linear-gradient(45deg, #3f0e40, #1a6f94);"></div>
-				<h3>Developer Blog</h3>
-				<p>Writing case studies, technical notes, and SEO-driven content around projects and web development.</p>
-				<div class="project-links">
-					<a href="https://laurentmaxhuni.vercel.app/blog" class="btn-text" target="_blank" rel="noopener noreferrer">Read Blog &rarr;</a>
-				</div>
-			</article>
-		</div>
-	</section>
-
-	<!-- Contact Section -->
-	<section id="contact" class="glass-card section-padding">
-		<h2 class="section-title">Get In Touch</h2>
-		<p class="lead-text">I’m interested in AI tools, modern product interfaces, and clean websites.</p>
-
-		<div class="contact-container">
-			<div class="contact-links">
-				<a href="https://github.com/LaurentMaxhuni" class="big-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-				<a href="https://www.linkedin.com/in/laurent-maxhuni-56a394304/" class="big-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-				<a href="https://laurentmaxhuni.vercel.app/blog" class="big-link" target="_blank" rel="noopener noreferrer">Blog</a>
+	<section class="projects">
+		<h2>stuff i made</h2>
+		<div class="projects-container">
+			<div class="project-card">
+				<h3>promptify</h3>
+				<p>this is a prompt enhancer for your ai prompts.</p>
+				<a href="https://promptifying.vercel.app" target="_blank">view project</a>
+			</div>
+			<div class="project-card">
+				<h3>free.ai</h3>
+				<p>this is a platform for exploring and experimenting with ai models.</p>
+				<a href="https://free-ai-lm.vercel.app" target="_blank">view project</a>
+			</div>
+			<div class="project-card">
+				<h3>project 3</h3>
+				<p>this is a description of project 3. it's a really cool project that i worked on.</p>
+				<a href="#">view project</a>
 			</div>
 		</div>
-
-		<footer class="footer">
-			<p>&copy; <span id="year"></span> Laurent Maxhuni.</p>
-		</footer>
 	</section>
+
+	<footer class="footer">
+		<p>&copy; <span id="year"></span> Laurent</p>
+	</footer>
 
 
 	<script src="./script.js"></script>

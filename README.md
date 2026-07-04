@@ -1,20 +1,21 @@
 # Laurent Maxhuni Portfolio
 
-A modern one-page portfolio website for Laurent Maxhuni, built with HTML, CSS, and JavaScript. The site features a glassmorphism-inspired design, animated starfield background, smooth scrolling, and animated content reveals.
+A playful one-page portfolio website for Laurent Maxhuni, built with HTML, CSS, and JavaScript. The design uses bold, boxy sections, thick outlines, and shadowed cards for a cartoon-inspired look.
 
 ## Features
 
-- Responsive landing page layout
-- Glass-effect navigation and content cards
-- Animated starfield canvas background
-- Smooth scrolling and scroll-reveal animations
-- Project highlights and contact links
+- Simple and clean one-page layout
+- Boxy, playful UI styling with strong shadows
+- Hero section with a clear introduction and call-to-action
+- About section with stacked, stylized content boxes
+- Projects section ready for your work samples
+- Footer with the current year shown automatically
 
 ## Project Structure
 
 - index.html — Main page structure and content
-- style.css — Visual styling, layout, and responsive behavior
-- script.js — Starfield animation, scroll reveal, and smooth navigation
+- style.css — Visual styling, layout, and the boxy/cartoon look
+- script.js — Small page interactions such as updating the footer year
 
 ## Preview Locally
 
@@ -32,4 +33,4 @@ http://localhost:8000
 
 ## Customize
 
-You can update the content in index.html, styling in style.css, and interactions in script.js to fit your personal brand or portfolio details.
+You can update the content in index.html, styling in style.css, and interactions in script.js to match your personal brand or portfolio details.
